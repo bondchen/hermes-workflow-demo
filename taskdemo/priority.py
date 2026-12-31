@@ -1,3 +1,3 @@
 def sort_tasks(tasks):
-    """Baseline preserves input order; issue A adds ordering."""
-    return list(tasks)
+    """Return a new list sorted by ascending numeric priority."""
+    return sorted(tasks, key=lambda task: task.get("priority", 3))
